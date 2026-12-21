@@ -1,0 +1,116 @@
+{
+  "Common": {
+    "skipToContent": "Passer au contenu",
+    "navigation": {
+      "Home": "Accueil",
+      "Learning Programs": "Programmes d’apprentissage",
+      "About Us": "À propos",
+      "Admission": "Admission",
+      "Contact Us": "Nous contacter"
+    },
+    "footer": {
+      "Explore": "Explorer",
+      "Admissions": "Admissions",
+      "Privacy Policy": "Politique de confidentialité",
+      "Terms of Use": "Conditions d’utilisation"
+    }
+  },
+  "Home": {
+    "hero": {
+      "title": "Construisons un avenir brillant\navec notre école",
+      "description": "PAME est une école qui s'engage à offrir une éducation de haute qualité et à mettre en œuvre un programme scolaire axé sur les technologies de l'information.",
+      "primaryCtaLabel": "Rejoignez-nous",
+      "secondaryCtaLabel": "En savoir plus",
+      "imageAlt": "Des élèves travaillant ensemble sur des ordinateurs"
+    },
+    "whyChooseUs": {
+      "tab": "Pourquoi nous choisir",
+      "title": "Choisissez une école de qualité\npour un avenir brillant",
+      "description": "PAME est une école qui s'engage à offrir une éducation de haute qualité et à mettre en œuvre un programme scolaire axé sur les technologies de l'information.",
+      "items": [
+        {
+          "title": "Les élèves sont accompagnés par leurs enseignants pour grandir et progresser",
+          "highlight": "accompagnés",
+          "description": "Les élèves peuvent devenir des diplômés compétents dans le domaine des technologies de l'information."
+        },
+        {
+          "title": "Les élèves sont préparés mentalement à avoir de grandes ambitions",
+          "highlight": "mentalement",
+          "description": "Les élèves sont encouragés à développer leur confiance en eux et à poursuivre leurs ambitions."
+        }
+      ]
+    },
+    "subjects": {
+      "tab": "Nos matières",
+      "title": "Découvrez nos programmes d’apprentissage",
+      "description": "PAME est une école qui s'engage à offrir une éducation de haute qualité et à mettre en œuvre un programme scolaire axé sur les technologies de l'information.",
+      "imageAlt": "Des élèves apprenant ensemble",
+      "items": {
+        "programming": {
+          "title": "Programmation",
+          "description": "Apprenez les langages de programmation avec des enseignants experts dans leurs domaines et préparez-vous à obtenir des certifications nationales et internationales."
+        },
+        "networking": {
+          "title": "Réseaux informatiques",
+          "description": "Les élèves découvrent les domaines des réseaux informatiques, notamment Proxy, Cisco et Ubiquiti, avec l’accompagnement d’enseignants spécialisés."
+        },
+        "internet-of-things": {
+          "title": "Internet des objets",
+          "description": "Approfondissez vos connaissances sur l’Internet des objets avec l’accompagnement d’un enseignant professionnel."
+        },
+        "computer-assembly": {
+          "title": "Assemblage d’ordinateurs",
+          "description": "Apprenez à assembler des ordinateurs avec l’aide de spécialistes et d’enseignants expérimentés."
+        }
+      }
+    },
+    "profileVideos": {
+      "tab": "Nos vidéos",
+      "title": "Découvrez notre école",
+      "description": "Découvrez notre environnement d’apprentissage, nos élèves et les activités de notre école.",
+      "items": {
+        "campus-life": {
+          "title": "La vie au sein de PAME Group of School"
+        },
+        "meet-our-students": {
+          "title": "Rencontrez nos élèves"
+        },
+        "learning-by-doing": {
+          "title": "Apprendre par la pratique"
+        }
+      }
+    },
+    "testimonials": {
+      "tab": "Témoignages",
+      "title": "Ce que disent nos anciens élèves",
+      "description": "Découvrez comment notre environnement d’apprentissage aide les élèves à grandir et à atteindre leurs objectifs.",
+      "items": {
+        "jacob-hopper": {
+          "quote": "Je suis profondément reconnaissant pour l’expérience enrichissante que j’ai vécue à PAME Group of School. Dès mon arrivée sur le campus, j’ai su que cet établissement était spécial."
+        },
+        "esther-howard": {
+          "quote": "Je peux affirmer que fréquenter PAME Group of School a été l’une des meilleures décisions de ma vie. L’environnement bienveillant et le dévouement des enseignants ont rendu cette expérience véritablement enrichissante."
+        },
+        "max-mayfield": {
+          "quote": "En tant qu’ancien élève de PAME Group of School, je peux affirmer que mon expérience a été exceptionnelle. J’ai su que j’avais fait le bon choix pour ma formation en informatique."
+        },
+        "olivia-carter": {
+          "quote": "Le soutien de mes camarades constitue encore aujourd’hui une base solide sur laquelle je m’appuie. Le travail d’équipe et les projets concrets nous ont permis de développer nos compétences professionnelles."
+        },
+        "mike-henderson": {
+          "quote": "Le programme était soigneusement conçu pour couvrir un large éventail de domaines informatiques, de la programmation et du développement logiciel aux réseaux et à la cybersécurité."
+        },
+        "lucas-bingham": {
+          "quote": "Dans l’ensemble, PAME Group of School a joué un rôle essentiel dans la construction de ma carrière et m’a donné la confiance nécessaire pour réussir dans le monde en constante évolution des technologies. Je resterai reconnaissant envers cet établissement."
+        },
+        "wheeler-stevens": {
+          "quote": "Même après avoir quitté PAME Group of School, cet établissement reste une ressource précieuse. Les rencontres entre anciens élèves me permettent de continuer à apprendre et à développer mon réseau."
+        }
+      }
+    },
+    "admissionCta": {
+      "title": "Prêt à construire un avenir brillant ?",
+      "label": "Faire une demande d’admission"
+    }
+  }
+}

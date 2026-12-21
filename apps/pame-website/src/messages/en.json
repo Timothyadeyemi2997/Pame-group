@@ -1,0 +1,116 @@
+{
+  "Common": {
+    "skipToContent": "Skip to content",
+    "navigation": {
+      "Home": "Home",
+      "Learning Programs": "Learning Programs",
+      "About Us": "About Us",
+      "Admission": "Admission",
+      "Contact Us": "Contact Us"
+    },
+    "footer": {
+      "Explore": "Explore",
+      "Admissions": "Admissions",
+      "Privacy Policy": "Privacy Policy",
+      "Terms of Use": "Terms of Use"
+    }
+  },
+  "Home": {
+    "hero": {
+      "title": "Let's Create a Brilliant\nFuture with Our School",
+      "description": "PAME school is a school that is committed to providing high quality education and implementing IT-based curriculum.",
+      "primaryCtaLabel": "Join with us",
+      "secondaryCtaLabel": "Get to know more",
+      "imageAlt": "Students working together on computers"
+    },
+    "whyChooseUs": {
+      "tab": "Why us",
+      "title": "Choose a Quality School\nfor a Bright Future",
+      "description": "PAME school is a school that is committed to providing high quality education and implementing IT-based curriculum.",
+      "items": [
+        {
+          "title": "Students will be guided by the teacher to grow and develop",
+          "highlight": "guided",
+          "description": "The students can become graduates who are competent in the field of IT."
+        },
+        {
+          "title": "Students are mentally equipped to have big dreams",
+          "highlight": "mentally",
+          "description": "The students are encouraged to build confidence and pursue ambitious dreams."
+        }
+      ]
+    },
+    "subjects": {
+      "tab": "Our subjects",
+      "title": "Explore Our Learning Programs",
+      "description": "PAME school is a school that is committed to providing high quality education and implementing IT-based curriculum.",
+      "imageAlt": "Students learning together",
+      "items": {
+        "programming": {
+          "title": "Programming",
+          "description": "Learn programming languages with teachers who are experts in their fields and get national to international certifications."
+        },
+        "networking": {
+          "title": "Networking",
+          "description": "Students will explore networking fields such as Proxy, Cisco, and Ubiquity guided by teachers who are experts in their fields."
+        },
+        "internet-of-things": {
+          "title": "Internet of Things",
+          "description": "Learn the internet of things in depth which will be guided by a professional teacher."
+        },
+        "computer-assembly": {
+          "title": "Computer Assembly",
+          "description": "Learn how to assemble computers with experts and expert teachers in their fields."
+        }
+      }
+    },
+    "profileVideos": {
+      "tab": "Our videos",
+      "title": "Discover Our School",
+      "description": "Discover our learning environment, students and school activities.",
+      "items": {
+        "campus-life": {
+          "title": "Campus life at PAME Group of School"
+        },
+        "meet-our-students": {
+          "title": "Meet our students"
+        },
+        "learning-by-doing": {
+          "title": "Learning by doing"
+        }
+      }
+    },
+    "testimonials": {
+      "tab": "Testimonials",
+      "title": "What Our Alumni Say",
+      "description": "Discover how our learning environment has helped students grow and achieve their goals.",
+      "items": {
+        "jacob-hopper": {
+          "quote": "I am incredibly grateful for the transformative experience I had at PAME Group of School. From the moment I stepped foot on campus, I knew I was in a special place."
+        },
+        "esther-howard": {
+          "quote": "I can confidently say that attending PAME Group of School was one of the best decisions of my life. The nurturing environment and dedicated faculty created a truly transformative learning experience."
+        },
+        "max-mayfield": {
+          "quote": "As a graduate of PAME Group of School, I can confidently say that my experience there was nothing short of exceptional. I knew I had made the right choice for my IT education."
+        },
+        "olivia-carter": {
+          "quote": "The support of my classmates is the strong foundation I still rely on. Through teamwork we were trusted with real projects, which helped build our professional skills."
+        },
+        "mike-henderson": {
+          "quote": "The curriculum was thoughtfully designed to cover a wide range of IT topics, from programming and software development to networking and cybersecurity."
+        },
+        "lucas-bingham": {
+          "quote": "Overall, PAME Group of School has played a pivotal role in shaping my career and giving me the confidence to excel in the ever-evolving world of technology. I will be grateful to this institution."
+        },
+        "wheeler-stevens": {
+          "quote": "Even after leaving PAME Group of School, it remains a fantastic resource. The alumni gatherings allow me to keep learning with my peers and expand my network."
+        }
+      }
+    },
+    "admissionCta": {
+      "title": "Ready to Create a Brilliant Future?",
+      "label": "Apply for Admission"
+    }
+  }
+}
