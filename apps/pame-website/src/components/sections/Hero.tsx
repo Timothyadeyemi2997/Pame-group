@@ -69,8 +69,8 @@ export default function Hero({ hero, statistics, admissionHref }: HeroProps) {
             className="object-cover"
           />
           {/* Notched corners from the design */}
-          <span aria-hidden className="absolute right-0 top-0 h-8 w-16 rounded-bl-[24px] bg-background sm:h-10 sm:w-20" />
-          <span aria-hidden className="absolute bottom-0 left-0 h-8 w-16 rounded-tr-[24px] bg-background sm:h-10 sm:w-20" />
+          <span aria-hidden className="absolute right-0 top-0 h-8 w-16 rounded-bl-24px bg-background sm:h-10 sm:w-20" />
+          <span aria-hidden className="absolute bottom-0 left-0 h-8 w-16 rounded-tr-24px bg-background sm:h-10 sm:w-20" />
         </div>
       </Container>
     </section>
