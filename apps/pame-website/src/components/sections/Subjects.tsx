@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Container from "@/components/ui/Container";
+import FloatingMedia from "@/components/ui/FloatingMedia";
 import SectionTitle, { SideTab } from "@/components/ui/SectionTitle";
 import type { SchoolConfig } from "@/types/school";
 
@@ -31,27 +32,30 @@ export default function Subjects({ content }: SubjectsProps) {
             ))}
           </ol>
 
-          <div className="relative mx-auto w-full max-w-[520px] pt-7 lg:ml-auto lg:mr-0">
-            {/* Browser-tab decoration from the design */}
-            <div
-              aria-hidden
-              className="absolute left-4 top-0 flex h-9 w-44 items-center gap-1.5 rounded-t-2xl bg-white/10 px-4"
-            >
-              <span className="size-2 rounded-full bg-red-400" />
-              <span className="size-2 rounded-full bg-yellow-400" />
-              <span className="size-2 rounded-full bg-green-400" />
+          {/* The whole browser frame floats together with the photo */}
+          <FloatingMedia className="mx-auto w-full max-w-[520px] lg:ml-auto lg:mr-0">
+            <div className="relative pt-7">
+              {/* Browser-tab decoration from the design */}
+              <div
+                aria-hidden
+                className="absolute left-4 top-0 flex h-9 w-44 items-center gap-1.5 rounded-t-2xl bg-white/10 px-4"
+              >
+                <span className="size-2 rounded-full bg-red-400" />
+                <span className="size-2 rounded-full bg-yellow-400" />
+                <span className="size-2 rounded-full bg-green-400" />
+              </div>
+              <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
+                <Image
+                  src={content.image.src}
+                  alt={content.image.alt}
+                  fill
+                  sizes="(min-width: 1024px) 520px, 100vw"
+                  className="object-cover"
+                />
+              </div>
+              <div aria-hidden className="mx-8 h-6 rounded-b-3xl bg-white/10" />
             </div>
-            <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
-              <Image
-                src={content.image.src}
-                alt={content.image.alt}
-                fill
-                sizes="(min-width: 1024px) 520px, 100vw"
-                className="object-cover"
-              />
-            </div>
-            <div aria-hidden className="mx-8 h-6 rounded-b-3xl bg-white/10" />
-          </div>
+          </FloatingMedia>
         </div>
       </Container>
     </section>

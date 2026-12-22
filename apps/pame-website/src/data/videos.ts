@@ -1,22 +1,29 @@
 import type { ProfileVideo } from "@/types/school";
 
-// Posters are placeholders. Add a `youtubeId` (or a self-hosted `src`) to make
-// the play button load a video. Nothing is loaded until the visitor clicks play.
+const IMAGEKIT = "https://ik.imagekit.io/klassico";
+
+/**
+ * Videos for the "Discover Our School" carousel.
+ * - `src` plays a self-hosted file (here, hosted on ImageKit) after the visitor presses play.
+ * - A video with no `src` or `youtubeId` shows a disabled play button until one is added.
+ * Posters use the programs photo for now; swap in a still from each video later.
+ */
 export const videos: ProfileVideo[] = [
   {
     id: "campus-life",
-    title: "Campus life at UP School",
-    poster: "/images/video-1.svg",
-    // youtubeId: "YOUR_YOUTUBE_ID",
+    title: "Campus life at PAME Group of School",
+    poster: `${IMAGEKIT}/programs.jpg`,
+    src: `${IMAGEKIT}/first-video.mp4`,
   },
   {
     id: "meet-our-students",
     title: "Meet our students",
-    poster: "/images/video-2.svg",
+    poster: `${IMAGEKIT}/programs.jpg`,
+    src: `${IMAGEKIT}/second-video.mp4`,
   },
   {
     id: "learning-by-doing",
     title: "Learning by doing",
-    poster: "/images/video-3.svg",
+    poster: `${IMAGEKIT}/programs.jpg`,
   },
 ];
