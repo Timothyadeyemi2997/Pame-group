@@ -56,13 +56,13 @@ export const schoolConfig: SchoolConfig = {
     { label: "Admission", href: "/admission" },
   ],
 
-    subjects: {
+  subjects: {
     tab: "Our subjects",
     title: "Explore Our Learning Programs",
     description: DESCRIPTION,
     items: subjects,
     image: {
-      src: "/images/subjects.svg",
+      src: "https://ik.imagekit.io/klassico/programs.jpg",
       alt: "Students learning together",
     },
   },
@@ -80,6 +80,10 @@ export const schoolConfig: SchoolConfig = {
     description:
       "Discover how our learning environment has helped students grow and achieve their goals.",
     items: testimonials,
+    image: {
+      src: "https://ik.imagekit.io/klassico/testimonials.jpg",
+      alt: "",
+    },
   },
 
   sections: {
@@ -91,7 +95,7 @@ export const schoolConfig: SchoolConfig = {
     admissionCta: true,
   },
 
-    // Admission call-to-action
+  // Admission call-to-action
   admissionCta: {
     title: "Ready to Create a Brilliant Future?",
     label: "Apply for Admission",
@@ -127,6 +131,10 @@ export const schoolConfig: SchoolConfig = {
   about: {
     title: "About PAME Group of School",
     intro: DESCRIPTION,
+    image: {
+      src: "https://ik.imagekit.io/klassico/about-us.jpg",
+      alt: "About PAME Group of School",
+    },
     history:
       "PAME group of School is committed to providing quality education and preparing students for the future.",
     mission:
@@ -179,12 +187,11 @@ export const schoolConfig: SchoolConfig = {
     ],
   },
 
-
   hero: {
     title: "Let's Create a Brilliant\nFuture with Our School",
     description: DESCRIPTION,
     image: {
-      src: "/images/hero.svg",
+      src: "https://ik.imagekit.io/klassico/hero.jpg",
       alt: "Students working together on computers",
     },
     primaryCtaLabel: "Join with us",
@@ -192,10 +199,16 @@ export const schoolConfig: SchoolConfig = {
   },
 
   partners: [
-    { name: "Oracle", logo: "/logos/oracle.svg", width: 150, height: 32 },
-    { name: "Python", logo: "/logos/python.svg", width: 150, height: 40 },
-    { name: "Cisco", logo: "/logos/cisco.svg", width: 100, height: 44 },
-    { name: "Microsoft", logo: "/logos/microsoft.svg", width: 190, height: 40 },
+    // { name: "Oracle", logo: "/logos/oracle.svg", width: 150, height: 32 },
+    // { name: "Cisco", logo: "/logos/cisco.svg", width: 100, height: 44 },
+    // { name: "Microsoft", logo: "/logos/microsoft.svg", width: 190, height: 40 },
+    { name: "Visual Studio Code", logo: "/logos/vscode.svg", width: 48, height: 48 },
+    { name: "C++", logo: "/logos/cpp.svg", width: 43, height: 48 },
+    { name: "Python", logo: "/logos/python.svg", width: 48, height: 48 },
+    { name: "Science", logo: "/logos/atom.svg", width: 40, height: 48 },
+    { name: "Mathematics", logo: "/logos/maths.svg", width: 44, height: 48 },
+    { name: "English", logo: "/logos/english.svg", width: 44, height: 48 },
+    { name: "Physics", logo: "/logos/physics.svg", width: 54, height: 48 },
   ],
 
   whyChooseUs: {
@@ -218,6 +231,15 @@ export const schoolConfig: SchoolConfig = {
         highlight: "mentally",
         description: "The students are encouraged to build confidence and pursue ambitious dreams.",
         href: "",
+        arrowPosition: "top",
+      },
+      {
+        icon: "sparkles",
+        title: "Students gain hands-on experience with modern technology",
+        highlight: "hands-on",
+        description:
+          "Practical lessons help students build real IT skills they can use beyond the classroom.",
+        href: "/programs",
         arrowPosition: "top",
       },
     ],

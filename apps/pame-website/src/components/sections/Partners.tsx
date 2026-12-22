@@ -1,29 +1,82 @@
+"use client";
+
 import Image from "next/image";
-import Container from "@/components/ui/Container";
-import type { Partner } from "@/types/school";
+import { motion, useReducedMotion } from "motion/react";
+import type { SchoolConfig } from "@/types/school";
 
 interface PartnersProps {
-  partners: Partner[];
+  partners: SchoolConfig["partners"];
+}
+
+/** Logos are drawn a little larger than their configured size. */
+const SCALE = 1.25;
+
+function Logo({ partner }: { partner: SchoolConfig["partners"][number] }) {
+  return (
+    <div className="flex h-16 items-center rounded-2xl bg-white px-5 shadow-sm">
+      <Image
+        src={partner.logo}
+        alt={partner.name}
+        width={Math.round(partner.width * SCALE)}
+        height={Math.round(partner.height * SCALE)}
+        className="object-contain"
+      />
+    </div>
+  );
 }
 
 export default function Partners({ partners }: PartnersProps) {
-  return (
-    <section aria-label="Our partners" className="noise bg-primary py-8 sm:py-10 lg:py-12">
-      <Container>
-        <ul className="flex flex-wrap items-center justify-center gap-x-10 gap-y-6 sm:gap-x-14 lg:justify-between">
+  const reduceMotion = useReducedMotion();
+
+  if (reduceMotion) {
+    return (
+      <section aria-label="Partners" className="bg-primary py-7 sm:py-9">
+        <ul className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-4 px-4">
           {partners.map((partner) => (
             <li key={partner.name}>
-              <Image
-                src={partner.logo}
-                alt={partner.name}
-                width={partner.width}
-                height={partner.height}
-                className="h-7 w-auto sm:h-9 lg:h-10"
-              />
+              <Logo partner={partner} />
             </li>
           ))}
         </ul>
-      </Container>
+      </section>
+    );
+  }
+
+  // One "half" is long enough to fill wide screens; the track holds two
+  // identical halves so sliding by -50% loops seamlessly.
+  const half = [...partners, ...partners];
+  const track = [...half, ...half];
+
+  return (
+    <section aria-label="Partners" className="overflow-hidden bg-primary py-7 sm:py-9">
+      <div className="[mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+        <motion.ul
+          className="flex w-max items-center"
+          animate={{ x: ["0%", "-50%"] }}
+          transition={{ duration: half.length * 3.5, ease: "linear", repeat: Infinity }}
+        >
+          {track.map((partner, index) => (
+            <li
+              key={`${partner.name}-${index}`}
+              className="px-4 sm:px-6"
+              aria-hidden={index >= half.length || undefined}
+            >
+              {/* Each logo swells and settles in turn as the strip slides */}
+              <motion.div
+                animate={{ scale: [1, 1.3, 1] }}
+                transition={{
+                  duration: 3,
+                  ease: "easeInOut",
+                  repeat: Infinity,
+                  delay: (index % partners.length) * 0.4,
+                }}
+              >
+                <Logo partner={partner} />
+              </motion.div>
+            </li>
+          ))}
+        </motion.ul>
+      </div>
     </section>
   );
 }

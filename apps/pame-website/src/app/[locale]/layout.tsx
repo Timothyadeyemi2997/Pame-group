@@ -15,6 +15,7 @@ import "../globals.css";
 import { schoolConfig } from "@/config";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import CookieConsent from "@/components/layout/CookieConsent";
 import { routing } from "@/i18n/routing";
 
 const workSans = Work_Sans({
@@ -187,6 +188,8 @@ export default async function LocaleLayout({
             social={social}
             footer={translatedFooter}
           />
+
+          <CookieConsent />
         </NextIntlClientProvider>
       </body>
     </html>

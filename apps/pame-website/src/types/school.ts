@@ -130,7 +130,7 @@ export interface SchoolConfig {
     items: WhyChooseUsItem[];
   };
 
-    subjects: {
+  subjects: {
     tab: string;
     title: string;
     description: string;
@@ -139,20 +139,22 @@ export interface SchoolConfig {
   };
 
   profileVideos: {
-  tab: string;
-  title: string;
-  description: string;
-  items: ProfileVideo[];
-};
+    tab: string;
+    title: string;
+    description: string;
+    items: ProfileVideo[];
+  };
 
   testimonials: {
     tab: string;
     title: string;
     description: string;
     items: Testimonial[];
+    /** Decorative photo shown behind the section. */
+    image: MediaImage;
   };
 
-    admissionCta: {
+  admissionCta: {
     title: string;
     label: string;
   };
@@ -166,6 +168,8 @@ export interface SchoolConfig {
   about: {
     title: string;
     intro: string;
+    /** Photo shown beside the school story. */
+    image: MediaImage;
     history: string;
     mission: string;
     vision: string;

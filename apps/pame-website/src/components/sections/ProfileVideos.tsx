@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -146,18 +145,19 @@ export default function ProfileVideos({ content }: ProfileVideosProps) {
         <div
           ref={scrollerRef}
           onScroll={sync}
-          className="mt-10 flex snap-x snap-mandatory gap-6 overflow-x-auto scrollbar-width:none [&::-webkit-scrollbar]:hidden"
+          className="mt-10 flex snap-x snap-mandatory gap-6 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
           {items.map((item, index) => (
-  <button
-    key={item.id}
-    type="button"
-    className="shrink-0 snap-start"
-    onClick={() => goTo(index)}
-  >
-    <VideoCard video={item} />
-  </button>
-))}
+            // A div, not a button: VideoCard already contains its own play
+            // button, and HTML does not allow a button inside a button.
+            <div
+              key={item.id}
+              className="shrink-0 snap-start"
+              onClick={() => goTo(index)}
+            >
+              <VideoCard video={item} />
+            </div>
+          ))}
         </div>
       </Container>
     </section>

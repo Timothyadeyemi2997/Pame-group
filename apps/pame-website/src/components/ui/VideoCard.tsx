@@ -68,3 +68,7 @@ export default function VideoCard({ video, className }: VideoCardProps) {
     </div>
   );
 }
+
+// the  video links
+// https://ik.imagekit.io/klassico/first-video.mp4
+// https://ik.imagekit.io/klassico/second-video.mp4

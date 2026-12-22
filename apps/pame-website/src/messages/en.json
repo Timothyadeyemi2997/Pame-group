@@ -6,13 +6,15 @@
       "Learning Programs": "Learning Programs",
       "About Us": "About Us",
       "Admission": "Admission",
-      "Contact Us": "Contact Us"
+      "Contact Us": "Contact Us",
+      "Learning Program": "Learning Program"
     },
     "footer": {
       "Explore": "Explore",
       "Admissions": "Admissions",
       "Privacy Policy": "Privacy Policy",
-      "Terms of Use": "Terms of Use"
+      "Terms of Use": "Terms of Use",
+      "copyright": "© 2026 PAME SCHOOL. All rights reserved."
     }
   },
   "Home": {
@@ -37,6 +39,11 @@
           "title": "Students are mentally equipped to have big dreams",
           "highlight": "mentally",
           "description": "The students are encouraged to build confidence and pursue ambitious dreams."
+        },
+        {
+          "title": "Students gain hands-on experience with modern technology",
+          "highlight": "hands-on",
+          "description": "Practical lessons help students build real IT skills they can use beyond the classroom."
         }
       ]
     },
@@ -112,5 +119,77 @@
       "title": "Ready to Create a Brilliant Future?",
       "label": "Apply for Admission"
     }
+  },
+  "Pages": {
+    "about": {
+      "metaTitle": "About Us",
+      "title": "About PAME Group of School",
+      "intro": "PAME school is a school that is committed to providing high quality education and implementing IT-based curriculum.",
+      "storyHeading": "Our story",
+      "history": "PAME group of School is committed to providing quality education and preparing students for the future.",
+      "missionHeading": "Our mission",
+      "mission": "To provide high-quality education that develops knowledgeable, confident and responsible students.",
+      "visionHeading": "Our vision",
+      "vision": "To become a leading institution in technology-driven education.",
+      "valuesHeading": "Our values",
+      "values": [
+        {
+          "title": "Excellence",
+          "description": "We encourage students to pursue excellence in learning."
+        },
+        {
+          "title": "Innovation",
+          "description": "We embrace creativity and modern learning approaches."
+        },
+        {
+          "title": "Integrity",
+          "description": "We promote honesty, responsibility and respect."
+        }
+      ]
+    },
+    "admission": {
+      "metaTitle": "Admission",
+      "title": "Admission at PAME Group of School",
+      "intro": "Take the next step towards a brilliant future. Explore our admission process.",
+      "stepsHeading": "How to apply",
+      "steps": [
+        {
+          "title": "Create an Account",
+          "description": "Start your application through our school management platform."
+        },
+        {
+          "title": "Complete Your Application",
+          "description": "Provide the required information and supporting documents."
+        },
+        {
+          "title": "Application Review",
+          "description": "The school will review your submitted application."
+        }
+      ],
+      "requirementsHeading": "Requirements",
+      "requirements": [
+        "Completed admission application",
+        "Previous academic records",
+        "Required identification documents",
+        "Recent passport photograph"
+      ],
+      "apply": "Apply for Admission",
+      "login": "Already have an account? Login"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "intro": "We would love to hear from you. Reach {name} using the details below.",
+      "address": "Address",
+      "email": "Email",
+      "phone": "Phone",
+      "apply": "Apply for Admission",
+      "sendEmail": "Send us an email"
+    }
+  },
+  "Cookies": {
+    "title": "We value your privacy",
+    "message": "We use cookies to keep the site working and to understand how it is used. You can accept or reject non-essential cookies.",
+    "accept": "Accept",
+    "reject": "Reject"
   }
 }

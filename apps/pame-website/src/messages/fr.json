@@ -6,13 +6,15 @@
       "Learning Programs": "Programmes d’apprentissage",
       "About Us": "À propos",
       "Admission": "Admission",
-      "Contact Us": "Nous contacter"
+      "Contact Us": "Nous contacter",
+      "Learning Program": "Programmes d’apprentissage"
     },
     "footer": {
       "Explore": "Explorer",
       "Admissions": "Admissions",
       "Privacy Policy": "Politique de confidentialité",
-      "Terms of Use": "Conditions d’utilisation"
+      "Terms of Use": "Conditions d’utilisation",
+      "copyright": "© 2026 PAME SCHOOL. Tous droits réservés."
     }
   },
   "Home": {
@@ -37,6 +39,11 @@
           "title": "Les élèves sont préparés mentalement à avoir de grandes ambitions",
           "highlight": "mentalement",
           "description": "Les élèves sont encouragés à développer leur confiance en eux et à poursuivre leurs ambitions."
+        },
+        {
+          "title": "Les élèves acquièrent une expérience pratique avec les technologies modernes",
+          "highlight": "pratique",
+          "description": "Des cours pratiques aident les élèves à développer de vraies compétences informatiques utiles au-delà de la classe."
         }
       ]
     },
@@ -112,5 +119,77 @@
       "title": "Prêt à construire un avenir brillant ?",
       "label": "Faire une demande d’admission"
     }
+  },
+  "Pages": {
+    "about": {
+      "metaTitle": "À propos",
+      "title": "À propos de PAME Group of School",
+      "intro": "PAME est une école qui s’engage à offrir une éducation de haute qualité et à mettre en œuvre un programme axé sur les technologies de l’information.",
+      "storyHeading": "Notre histoire",
+      "history": "PAME Group of School s’engage à offrir une éducation de qualité et à préparer les élèves à l’avenir.",
+      "missionHeading": "Notre mission",
+      "mission": "Offrir une éducation de haute qualité qui forme des élèves instruits, confiants et responsables.",
+      "visionHeading": "Notre vision",
+      "vision": "Devenir un établissement de référence dans l’enseignement axé sur la technologie.",
+      "valuesHeading": "Nos valeurs",
+      "values": [
+        {
+          "title": "Excellence",
+          "description": "Nous encourageons les élèves à viser l’excellence dans leurs études."
+        },
+        {
+          "title": "Innovation",
+          "description": "Nous misons sur la créativité et les méthodes d’apprentissage modernes."
+        },
+        {
+          "title": "Intégrité",
+          "description": "Nous cultivons l’honnêteté, la responsabilité et le respect."
+        }
+      ]
+    },
+    "admission": {
+      "metaTitle": "Admission",
+      "title": "Admission à PAME Group of School",
+      "intro": "Faites le prochain pas vers un avenir brillant. Découvrez notre processus d’admission.",
+      "stepsHeading": "Comment postuler",
+      "steps": [
+        {
+          "title": "Créez un compte",
+          "description": "Commencez votre demande sur notre plateforme de gestion scolaire."
+        },
+        {
+          "title": "Remplissez votre demande",
+          "description": "Fournissez les informations et les justificatifs requis."
+        },
+        {
+          "title": "Examen de la demande",
+          "description": "L’école examinera la demande que vous avez envoyée."
+        }
+      ],
+      "requirementsHeading": "Pièces à fournir",
+      "requirements": [
+        "Formulaire de demande d’admission rempli",
+        "Dossiers scolaires antérieurs",
+        "Pièces d’identité requises",
+        "Photo d’identité récente"
+      ],
+      "apply": "Faire une demande d’admission",
+      "login": "Vous avez déjà un compte ? Connectez-vous"
+    },
+    "contact": {
+      "title": "Nous contacter",
+      "intro": "Nous serions ravis d’avoir de vos nouvelles. Contactez {name} aux coordonnées ci-dessous.",
+      "address": "Adresse",
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "apply": "Faire une demande d’admission",
+      "sendEmail": "Envoyez-nous un e-mail"
+    }
+  },
+  "Cookies": {
+    "title": "Nous respectons votre vie privée",
+    "message": "Nous utilisons des cookies pour assurer le bon fonctionnement du site et comprendre comment il est utilisé. Vous pouvez accepter ou refuser les cookies non essentiels.",
+    "accept": "Accepter",
+    "reject": "Refuser"
   }
 }

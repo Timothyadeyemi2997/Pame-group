@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Star } from "lucide-react";
-import AppLink from "@/components/ui/AppLink";
 import Container from "@/components/ui/Container";
+import FloatingMedia from "@/components/ui/FloatingMedia";
 import SectionTitle, { SideTab } from "@/components/ui/SectionTitle";
 import { cn, getInitials } from "@/lib/utils";
 import type { SchoolConfig, Testimonial } from "@/types/school";
@@ -9,6 +9,14 @@ import type { SchoolConfig, Testimonial } from "@/types/school";
 interface TestimonialsProps {
   content: SchoolConfig["testimonials"];
 }
+
+/** Desktop column count per row, so every card fits inside the page width. */
+const DESKTOP_COLUMNS: Record<number, string> = {
+  1: "lg:grid-cols-1",
+  2: "lg:grid-cols-2",
+  3: "lg:grid-cols-3",
+  4: "lg:grid-cols-4",
+};
 
 function Rating({ value }: { value: number }) {
   return (
@@ -29,7 +37,7 @@ function Rating({ value }: { value: number }) {
 
 function TestimonialCard({ item }: { item: Testimonial }) {
   return (
-    <li className="w-[300px] shrink-0 sm:w-[340px] lg:w-[400px]">
+    <li className="w-[300px] shrink-0 sm:w-[340px] lg:w-auto">
       <figure className="flex h-full flex-col rounded-2xl border border-black/5 bg-surface p-6">
         <blockquote className="text-[15px] leading-relaxed text-muted">{item.quote}</blockquote>
         <hr className="my-5 mt-auto border-black/10" />
@@ -65,8 +73,20 @@ export default function Testimonials({ content }: TestimonialsProps) {
   const rows = [content.items.slice(0, 3), content.items.slice(3)].filter((row) => row.length > 0);
 
   return (
-    <section className="relative pb-12 pt-4 lg:pb-16 lg:pt-8">
-      <SideTab label={content.tab} className="top-4 lg:top-8" />
+    <section className="relative isolate overflow-hidden py-16 lg:py-24">
+      {/* Decorative background photo with a light overlay so text stays readable */}
+      <FloatingMedia variant="drift" className="absolute inset-0 -z-20">
+        <Image
+          src={content.image.src}
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover"
+        />
+      </FloatingMedia>
+      <div aria-hidden className="absolute inset-0 -z-10 bg-background/85" />
+
+      <SideTab label={content.tab} />
       <Container>
         <SectionTitle align="center" title={content.title} />
 
@@ -74,9 +94,14 @@ export default function Testimonials({ content }: TestimonialsProps) {
           {rows.map((row, index) => (
             <div
               key={index}
-              className="no-scrollbar -mx-4 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:flex lg:justify-center lg:overflow-hidden lg:px-0"
+              className="no-scrollbar -mx-4 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:overflow-visible lg:px-0"
             >
-              <ul className="flex w-max gap-4">
+              <ul
+                className={cn(
+                  "flex w-max gap-4 lg:grid lg:w-full",
+                  DESKTOP_COLUMNS[row.length] ?? "lg:grid-cols-3",
+                )}
+              >
                 {row.map((item) => (
                   <TestimonialCard key={item.id} item={item} />
                 ))}
@@ -84,7 +109,6 @@ export default function Testimonials({ content }: TestimonialsProps) {
             </div>
           ))}
         </div>
-
       </Container>
     </section>
   );
