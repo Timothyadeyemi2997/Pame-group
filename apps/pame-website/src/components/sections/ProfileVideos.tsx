@@ -95,7 +95,7 @@ export default function ProfileVideos({ content }: ProfileVideosProps) {
   };
 
   const arrowBase =
-    "grid size-11 place-items-center rounded-full border transition sm:size-14";
+    "grid size-10 place-items-center rounded-full border transition sm:size-12";
 
   const arrowEnabled =
     "border-primary text-primary hover:bg-primary/5";
@@ -104,7 +104,7 @@ export default function ProfileVideos({ content }: ProfileVideosProps) {
     "cursor-default border-transparent bg-neutral-200 text-neutral-500";
 
   return (
-    <section className="relative py-16 lg:py-24">
+    <section className="relative py-12 lg:py-16">
       <SideTab label={content.tab} />
 
       <Container>
@@ -145,14 +145,14 @@ export default function ProfileVideos({ content }: ProfileVideosProps) {
         <div
           ref={scrollerRef}
           onScroll={sync}
-          className="mt-10 flex snap-x snap-mandatory gap-6 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          className="mt-8 flex snap-x snap-mandatory scroll-pl-8 gap-5 overflow-x-auto px-8 py-3 [mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
           {items.map((item, index) => (
             // A div, not a button: VideoCard already contains its own play
             // button, and HTML does not allow a button inside a button.
             <div
               key={item.id}
-              className="shrink-0 snap-start"
+              className="w-[240px] shrink-0 snap-start sm:w-[280px] lg:w-[320px]"
               onClick={() => goTo(index)}
             >
               <VideoCard video={item} />

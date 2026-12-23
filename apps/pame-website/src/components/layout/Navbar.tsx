@@ -1,13 +1,14 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { ChevronDown, Globe } from "lucide-react";
 import AppLink from "@/components/ui/AppLink";
 import Button from "@/components/ui/Button";
 import Container from "@/components/ui/Container";
 import Logo from "@/components/ui/Logo";
+import LanguageSwitcher from "./languageSwitcher";
 import MobileMenu from "./MobileMenu";
 import { cn } from "@/lib/utils";
+import { isActivePath } from "@/lib/locale-path";
 import type { NavLink } from "@/types/navigation";
 
 interface NavbarProps {
@@ -27,7 +28,7 @@ export default function Navbar({ schoolName, logo, links, loginHref }: NavbarPro
 
         <nav aria-label="Main" className="hidden items-center gap-8 lg:flex">
           {links.map((link) => {
-            const active = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
+            const active = isActivePath(pathname, link.href);
             return (
               <AppLink
                 key={link.href + link.label}
@@ -45,15 +46,7 @@ export default function Navbar({ schoolName, logo, links, loginHref }: NavbarPro
         </nav>
 
         <div className="hidden items-center gap-6 justify-self-end lg:flex">
-          <button
-            type="button"
-            aria-label="Language: English"
-            className="flex items-center gap-1.5 text-[15px] text-ink"
-          >
-            <Globe aria-hidden className="size-18px" strokeWidth={1.5} />
-            Eng
-            <ChevronDown aria-hidden className="size-3.5" />
-          </button>
+          <LanguageSwitcher placement="bottom" />
           <Button href={loginHref} size="sm">
             Login
           </Button>

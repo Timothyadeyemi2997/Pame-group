@@ -1,6 +1,6 @@
 "use client";
 
-import { Children, type ReactNode } from "react";
+import { Children, useEffect, useRef, useState, type ReactNode } from "react";
 import { motion, useReducedMotion } from "motion/react";
 
 interface RevealProps {
@@ -10,9 +10,45 @@ interface RevealProps {
   delay?: number;
 }
 
-/** Fades and slides its content in the first time it scrolls into view. */
+/**
+ * Fades and slides its content in once it has scrolled into view.
+ *
+ * The position is checked on scroll instead of relying on an intersection
+ * observer, so a section is also revealed when the visitor jumps past it
+ * (anchor links, dragging the scrollbar, fast flicks on a phone).
+ */
 export default function Reveal({ children, className, delay = 0 }: RevealProps) {
   const reduceMotion = useReducedMotion();
+  const ref = useRef<HTMLDivElement>(null);
+  const [shown, setShown] = useState(false);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (shown || !el) return;
+
+    let frame = 0;
+
+    const check = () => {
+      frame = 0;
+      if (el.getBoundingClientRect().top < window.innerHeight - 60) {
+        setShown(true);
+      }
+    };
+
+    const schedule = () => {
+      if (!frame) frame = window.requestAnimationFrame(check);
+    };
+
+    schedule();
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+
+    return () => {
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+      if (frame) window.cancelAnimationFrame(frame);
+    };
+  }, [shown]);
 
   if (reduceMotion) {
     return <div className={className}>{children}</div>;
@@ -20,10 +56,10 @@ export default function Reveal({ children, className, delay = 0 }: RevealProps) 
 
   return (
     <motion.div
+      ref={ref}
       className={className}
       initial={{ opacity: 0, y: 32 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "0px 0px -80px 0px" }}
+      animate={shown ? { opacity: 1, y: 0 } : { opacity: 0, y: 32 }}
       transition={{ duration: 0.6, delay, ease: "easeOut" }}
     >
       {children}

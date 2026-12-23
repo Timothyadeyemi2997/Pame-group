@@ -69,7 +69,7 @@ export const schoolConfig: SchoolConfig = {
 
   profileVideos: {
     tab: "Our videos",
-    title: "Discover Our School",
+    title: "At PAME Group of School",
     description: DESCRIPTION,
     items: videos,
   },
