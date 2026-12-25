@@ -1,7 +1,7 @@
-import Image from "next/image";
 import Button from "@/components/ui/Button";
 import Container from "@/components/ui/Container";
 import FloatingMedia from "@/components/ui/FloatingMedia";
+import HeroSlider from "./HeroSlider";
 import { Lines } from "@/components/ui/SectionTitle";
 import type { SchoolConfig } from "@/types/school";
 
@@ -61,19 +61,7 @@ export default function Hero({ hero, statistics, admissionHref }: HeroProps) {
         </div>
 
         <FloatingMedia className="mx-auto w-full max-w-xl lg:max-w-none">
-          <div className="relative aspect-4/3 w-full overflow-hidden rounded-[28px]">
-            <Image
-              src={hero.image.src}
-              alt={hero.image.alt}
-              fill
-              priority
-              sizes="(min-width: 1024px) 560px, 100vw"
-              className="object-cover"
-            />
-            {/* Notched corners from the design */}
-            <span aria-hidden className="absolute right-0 top-0 h-8 w-16 rounded-bl-[24px] bg-background sm:h-10 sm:w-20" />
-            <span aria-hidden className="absolute bottom-0 left-0 h-8 w-16 rounded-tr-[24px] bg-background sm:h-10 sm:w-20" />
-          </div>
+          <HeroSlider images={hero.images ?? [hero.image]} alt={hero.image.alt} />
         </FloatingMedia>
       </Container>
     </section>

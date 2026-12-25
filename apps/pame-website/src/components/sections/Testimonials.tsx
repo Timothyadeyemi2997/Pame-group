@@ -37,7 +37,7 @@ function Rating({ value }: { value: number }) {
 
 function TestimonialCard({ item }: { item: Testimonial }) {
   return (
-    <li className="w-[300px] shrink-0 sm:w-[340px] lg:w-auto">
+    <li className="min-w-0">
       <figure className="flex h-full flex-col rounded-2xl border border-black/5 bg-surface p-6">
         <blockquote className="text-[15px] leading-relaxed text-muted">{item.quote}</blockquote>
         <hr className="my-5 mt-auto border-black/10" />
@@ -90,23 +90,18 @@ export default function Testimonials({ content }: TestimonialsProps) {
       <Container>
         <SectionTitle align="center" title={content.title} />
 
-        <div className="mt-10 space-y-4 lg:mt-14">
+        {/* One column on phones, two on tablets; on desktop the two rows (3 + 4 cards) return */}
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:mt-14 lg:block lg:space-y-4">
           {rows.map((row, index) => (
-            <div
+            <ul
               key={index}
-              className="no-scrollbar -mx-4 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:overflow-visible lg:px-0"
+              role="list"
+              className={cn("contents lg:grid lg:gap-4", DESKTOP_COLUMNS[row.length] ?? "lg:grid-cols-3")}
             >
-              <ul
-                className={cn(
-                  "flex w-max gap-4 lg:grid lg:w-full",
-                  DESKTOP_COLUMNS[row.length] ?? "lg:grid-cols-3",
-                )}
-              >
-                {row.map((item) => (
-                  <TestimonialCard key={item.id} item={item} />
-                ))}
-              </ul>
-            </div>
+              {row.map((item) => (
+                <TestimonialCard key={item.id} item={item} />
+              ))}
+            </ul>
           ))}
         </div>
       </Container>

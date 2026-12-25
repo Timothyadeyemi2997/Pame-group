@@ -73,7 +73,7 @@
     },
     "profileVideos": {
       "tab": "Nos vidéos",
-      "title": "Découvrez notre école",
+      "title": "Derniers événements à PAME",
       "description": "Découvrez notre environnement d’apprentissage, nos élèves et les activités de notre école.",
       "items": {
         "campus-life": {
@@ -191,5 +191,8 @@
     "message": "Nous utilisons des cookies pour assurer le bon fonctionnement du site et comprendre comment il est utilisé. Vous pouvez accepter ou refuser les cookies non essentiels.",
     "accept": "Accepter",
     "reject": "Refuser"
+  },
+  "Loading": {
+    "welcome": "Bienvenue à PAME Group of School"
   }
 }

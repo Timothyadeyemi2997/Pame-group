@@ -5,12 +5,12 @@
  * brand colours from the active school's config (branding.*).
  */
 :root {
-  --primary: #075bc7;
+  --primary: #041d41;
   --secondary: #111111;
   --background: #ffffff;
   --text: #171717;
   --surface: #f6f6f6;
-  --muted: #6b6b6b;
+  --muted: #4e4c4c;
 }
 
 @theme inline {

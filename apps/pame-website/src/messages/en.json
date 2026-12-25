@@ -73,7 +73,7 @@
     },
     "profileVideos": {
       "tab": "Our videos",
-      "title": "Discover Our School",
+      "title": "Latest Events in PAME",
       "description": "Discover our learning environment, students and school activities.",
       "items": {
         "campus-life": {
@@ -123,8 +123,8 @@
   "Pages": {
     "about": {
       "metaTitle": "About Us",
-      "title": "About PAME Group of School",
-      "intro": "PAME school is a school that is committed to providing high quality education and implementing IT-based curriculum.",
+      "title": "ABOUT PAME ",
+      "intro": "Pame Group of school is a school that is committed to providing high quality education and implementing IT-based curriculum.",
       "storyHeading": "Our story",
       "history": "PAME group of School is committed to providing quality education and preparing students for the future.",
       "missionHeading": "Our mission",
@@ -191,5 +191,8 @@
     "message": "We use cookies to keep the site working and to understand how it is used. You can accept or reject non-essential cookies.",
     "accept": "Accept",
     "reject": "Reject"
+  },
+  "Loading": {
+    "welcome": "Welcome to PAME Group of School"
   }
 }

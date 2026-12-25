@@ -9,11 +9,11 @@ interface PartnersProps {
 }
 
 /** Logos are drawn a little larger than their configured size. */
-const SCALE = 1.25;
+const SCALE = 0.80;
 
 function Logo({ partner }: { partner: SchoolConfig["partners"][number] }) {
   return (
-    <div className="flex h-16 items-center rounded-2xl bg-white px-5 shadow-sm">
+    <div className="flex h-10 items-center rounded-2xl bg-opacity px-5 shadow-sm">
       <Image
         src={partner.logo}
         alt={partner.name}

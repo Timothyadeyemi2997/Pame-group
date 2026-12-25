@@ -16,6 +16,7 @@ import { schoolConfig } from "@/config";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import CookieConsent from "@/components/layout/CookieConsent";
+import PageTransition from "@/components/layout/PageTransition";
 import { routing } from "@/i18n/routing";
 
 const workSans = Work_Sans({
@@ -160,6 +161,7 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale}
+      data-scroll-behavior="smooth"
       className={workSans.variable}
       style={brandVars}
     >
@@ -190,6 +192,7 @@ export default async function LocaleLayout({
           />
 
           <CookieConsent />
+          <PageTransition />
         </NextIntlClientProvider>
       </body>
     </html>

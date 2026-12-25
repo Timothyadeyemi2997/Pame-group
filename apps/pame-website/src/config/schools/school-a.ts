@@ -20,10 +20,10 @@ export const schoolConfig: SchoolConfig = {
   },
 
   branding: {
-    primary: "#075BC7",
-    secondary: "#111111",
-    background: "#FFFFFF",
-    text: "#171717",
+    primary: "#0B2A6F", // navy blue
+    secondary: "#111111", // black (dark sections) - unchanged
+    background: "#CFE8F6", // light ocean blue
+    text: "#171717", // black text - unchanged
   },
 
   contact: {
@@ -69,7 +69,7 @@ export const schoolConfig: SchoolConfig = {
 
   profileVideos: {
     tab: "Our videos",
-    title: "At PAME Group of School",
+    title: "Discover Our School",
     description: DESCRIPTION,
     items: videos,
   },
@@ -194,19 +194,37 @@ export const schoolConfig: SchoolConfig = {
       src: "https://ik.imagekit.io/klassico/hero.jpg",
       alt: "Students working together on computers",
     },
+    images: [
+      {
+        src: "https://ik.imagekit.io/klassico/hero.jpg",
+        alt: "Students working together on computers",
+      },
+      {
+        src: "https://ik.imagekit.io/klassico/programs.jpg",
+        alt: "Students learning together",
+      },
+      {
+        src: "https://ik.imagekit.io/klassico/about-us.jpg",
+        alt: "Life at PAME Group of School",
+      },
+      {
+        src: "https://ik.imagekit.io/klassico/testimonials.jpg",
+        alt: "Teaching in the classroom",
+      },
+    ],
     primaryCtaLabel: "Join with us",
     secondaryCta: { label: "Get to know more", href: "/about" },
   },
 
   partners: [
-    // { name: "Oracle", logo: "/logos/oracle.svg", width: 150, height: 32 },
-    // { name: "Cisco", logo: "/logos/cisco.svg", width: 100, height: 44 },
-    // { name: "Microsoft", logo: "/logos/microsoft.svg", width: 190, height: 40 },
+    { name: "Oracle", logo: "/logos/oracle.svg", width: 150, height: 32 },
+    { name: "Cisco", logo: "/logos/cisco.svg", width: 100, height: 44 },
+    { name: "Microsoft", logo: "/logos/microsoft.svg", width: 190, height: 40 },
     { name: "Visual Studio Code", logo: "/logos/vscode.svg", width: 48, height: 48 },
     { name: "C++", logo: "/logos/cpp.svg", width: 43, height: 48 },
-    { name: "Python", logo: "/logos/python.svg", width: 48, height: 48 },
+    { name: "Python", logo: "/logos/python-logo.svg", width: 48, height: 48 },
     { name: "Science", logo: "/logos/atom.svg", width: 40, height: 48 },
-    { name: "Mathematics", logo: "/logos/maths.svg", width: 44, height: 48 },
+    { name: "Mathematics", logo: "/logos/mathematics.svg", width: 44, height: 48 },
     { name: "English", logo: "/logos/english.svg", width: 44, height: 48 },
     { name: "Physics", logo: "/logos/physics.svg", width: 54, height: 48 },
   ],

@@ -117,6 +117,8 @@ export interface SchoolConfig {
     title: string;
     description: string;
     image: MediaImage;
+    /** Images for the hero slideshow. When omitted, `image` is shown on its own. */
+    images?: MediaImage[];
     primaryCtaLabel: string;
     secondaryCta: NavLink;
   };
